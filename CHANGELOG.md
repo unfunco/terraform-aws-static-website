@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.6.1](https://github.com/unfunco/terraform-aws-static-website/compare/v0.6.0...v0.6.1) (2026-12-07)
+
+
+### ⚙️ Continuous integration
+
+* Label PRs on pull_request instead of pull_request_target ([#68](https://github.com/unfunco/terraform-aws-static-website/issues/68)) ([0de5b23](https://github.com/unfunco/terraform-aws-static-website/commit/0de5b23d6f16b737962dbcf7be8d74b29d8743f0))
+
+
+### 🧹 Miscellaneous
+
+* Replace Dependabot reviewers with CODEOWNERS ([#64](https://github.com/unfunco/terraform-aws-static-website/issues/64)) ([d7c84cd](https://github.com/unfunco/terraform-aws-static-website/commit/d7c84cd5119e111dbf070a852a7e77396acb042d))
+* Standardise changelog emoji sections ([#66](https://github.com/unfunco/terraform-aws-static-website/issues/66)) ([d278a80](https://github.com/unfunco/terraform-aws-static-website/commit/d278a8043f303ff901bddd6093338ae0e4d32600))
+* Upgrade Terraform to v1.17.3 ([#67](https://github.com/unfunco/terraform-aws-static-website/issues/67)) ([6d59871](https://github.com/unfunco/terraform-aws-static-website/commit/6d598714fb41389e90a28fa567396977d53c04aa))
+
 ## [0.6.0](https://github.com/unfunco/terraform-aws-static-website/compare/v0.5.0...v0.6.0) (2026-11-14)
 
 
